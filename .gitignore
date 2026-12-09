@@ -41,3 +41,8 @@ example
 # generated native folders
 /ios
 /android
+# CI / temporary
+coverage/
+src.rar
+testids.patch
+README-AR.md
